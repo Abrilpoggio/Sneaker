@@ -7,7 +7,7 @@ export default async function AdminLayout({ children }: { children: ReactNode })
   await requireAdmin();
 
   return (
-    <div className="-mx-4 -my-8">
+    <div data-full-bleed>
       <AdminNav />
       <div className="mx-auto w-full max-w-[1280px] px-6 py-8">{children}</div>
     </div>
